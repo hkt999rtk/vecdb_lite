@@ -1,0 +1,11 @@
+build/
+build-coverage/
+coverage/
+.DS_Store
+.cache/
+Testing/
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+
